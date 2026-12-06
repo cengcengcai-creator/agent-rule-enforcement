@@ -1,6 +1,6 @@
 {
   "name": "agent-rule-enforcement",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "AgentSkill: audit whether agent rules are actually enforced - four tiers, blocking vs detection coverage, behavior checks over event logs",
   "keywords": [
     "agent-skills",
